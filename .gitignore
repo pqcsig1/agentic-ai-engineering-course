@@ -207,5 +207,5 @@ inputs/
 !lessons/writing_workflow/tests/fixtures/configs/
 .env
 *.key
-generate_keys.py
-config
+keys/*.key
+keys/*.key_secret
