@@ -208,3 +208,4 @@ inputs/
 .env
 *.key
 generate_keys.py
+config
